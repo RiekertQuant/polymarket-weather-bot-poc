@@ -1,12 +1,45 @@
 {
-  "scan_time": "2026-12-19T19:25:34.085105Z",
+  "scan_time": "2026-12-19T22:38:58.938019Z",
   "scan_date": "2026-12-19",
   "data_source": "polymarket_api",
   "weather_source": "nws",
-  "markets_scanned": 0,
+  "markets_scanned": 2,
   "signals_generated": 0,
   "signals": [],
-  "all_markets": [],
+  "all_markets": [
+    {
+      "market_id": "7877404",
+      "title": "Highest temperature in NYC on December 19? - 33\u00b0F or below",
+      "city": "New York City",
+      "threshold_celsius": null,
+      "threshold_celsius_upper": 0.8333333333333334,
+      "comparison": "<=",
+      "target_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "market_price": 0.0005,
+      "p_model": 0.20325638181111022,
+      "forecast_temp": 3.638888888888889,
+      "edge": 0.20275638181111022,
+      "should_trade": false,
+      "filter_reason": "price_too_low"
+    },
+    {
+      "market_id": "7877414",
+      "title": "Highest temperature in NYC on December 19? - 52\u00b0F or higher",
+      "city": "New York City",
+      "threshold_celsius": 10.833333333333334,
+      "threshold_celsius_upper": null,
+      "comparison": ">=",
+      "target_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "market_price": 0.0005,
+      "p_model": 0.026493259266039515,
+      "forecast_temp": 3.638888888888889,
+      "edge": 0.025993259266039515,
+      "should_trade": false,
+      "filter_reason": "price_too_low"
+    }
+  ],
   "settings": {
     "price_min": 0.01,
     "price_max": 0.2,
