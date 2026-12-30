@@ -1,6 +1,14 @@
 {
   "scans": [
     {
+      "date": "2026-12-30",
+      "scan_time": "2026-12-30T05:21:31.604312Z",
+      "data_source": "polymarket_api",
+      "markets_scanned": 0,
+      "signals_generated": 0,
+      "signals": []
+    },
+    {
       "date": "2026-12-29",
       "scan_time": "2026-12-29T23:59:44.904157Z",
       "data_source": "polymarket_api",
@@ -709,14 +717,6 @@
       "scan_time": "2026-10-02T22:40:28.365989Z",
       "data_source": "polymarket_api",
       "markets_scanned": 22,
-      "signals_generated": 0,
-      "signals": []
-    },
-    {
-      "date": "2026-10-01",
-      "scan_time": "2026-10-01T20:39:05.443662Z",
-      "data_source": "polymarket_api",
-      "markets_scanned": 0,
       "signals_generated": 0,
       "signals": []
     }
